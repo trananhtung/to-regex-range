@@ -1,0 +1,25 @@
+[package]
+name = "to-regex-range"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Generate a compact regex that matches an integer range: (1, 99) -> [1-9]|[1-9][0-9]. A faithful port of the to-regex-range npm package. Zero dependencies, no_std."
+documentation = "https://docs.rs/to-regex-range"
+repository = "https://github.com/trananhtung/to-regex-range"
+homepage = "https://github.com/trananhtung/to-regex-range"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["regex", "range", "number", "integer", "pattern"]
+categories = ["text-processing", "parser-implementations", "no-std"]
+authors = ["trananhtung"]
+exclude = ["/.github", "/.gitignore"]
+
+[dependencies]
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
